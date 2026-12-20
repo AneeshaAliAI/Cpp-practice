@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    // Single Line Comment - Compiler isko ignore karta hai
+    // Single Line Comment - Compiler ignores it.
     cout << "Definition: Comment is a note for human, compiler ignores it." << endl;
 
     /* Multi Line Comment
